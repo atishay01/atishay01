@@ -14,6 +14,7 @@ AI/ML Engineer building production LLM applications — LangChain agents, multim
 |---|---|---|
 | **[Fake News Detector](https://github.com/atishay01/fake-news-detector)** · [live demo](https://atishay-fake-news-detector.streamlit.app) | Multimodal classifier — text + image + source metadata, late-fused with per-modality explainability | RoBERTa · CLIP · Streamlit |
 | **[Olist SQL Agent](https://github.com/atishay01/Ai_agent)** | Natural-language chatbot over a Postgres e-commerce warehouse | LangChain · Groq · FastAPI · Postgres |
+| **[Northwind Sales Dashboard](https://github.com/atishay01/northwind-sales-powerbi)** | Power BI star-schema model with DAX measures on public Northwind data; README numbers are checked by tests | Power BI · DAX · Python |
 | **[Any-Ticker Stock Forecast](https://github.com/atishay01/stock-market-prediction)** | Cross-ticker next-day close forecaster with scale-free features | RandomForest · Keras LSTM · Flask |
 
 ### Tech I work with
